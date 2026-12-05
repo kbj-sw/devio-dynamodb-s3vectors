@@ -79,4 +79,8 @@ S3 Vectors の data processed はクエリ 1 回あたりの処理量が公開�
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
 
+### 元記事
+
+- https://dev.classmethod.jp/articles/dynamodb-vector-s3vectors-diff/
+
 依存関係と実行には同梱の `requirements.txt` を使ってください。
