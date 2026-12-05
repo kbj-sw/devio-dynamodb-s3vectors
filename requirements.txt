@@ -1,0 +1,3 @@
+# DynamoDB の VectorIndexes / SearchVectors は botocore 1.43.64 以降のサービスモデルが必要
+boto3
+botocore>=1.43.64
